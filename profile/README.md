@@ -1,27 +1,22 @@
 # CodeOps Studio
 
-A plugin-powered mobile IDE for Android OS. Code, run and deploy anywhere anytime – without a laptop.
+Motto: **Code anywhere, anytime.**
 
-## Our Mission
+aka `CodeOps` is a general-purpose IDE for Android. Edit, run and deploy code right from your Android phone or tablet.
 
-Build a **decentralized, community-driven IDE** for Android OS.
+## Our aim
 
-CodeOps Studio exists because we believe coding should have no limits. Whether you're learning, shipping, or just curious — this platform is for you.
+To develop a full-featured, native IDE for Android OS.
 
-- **For beginners** – Start learning to code today. No laptop needed. Just your phone and curiosity.
-- **For enthusiasts** – Your phone is your playground. Build code and excitement.
-- **For pros on the go** – Code when inspiration strikes — anywhere, anytime.
+- **For beginners:** Not having a laptop shouldn’t stop you from learning to code.
+- **For enthusiasts:** Build and ship from anywhere, using the computer already in your pocket.
 
-## Projects
+## Capability
 
-| Repository | Description |
-|------------|-------------|
-| [`plugin-sdk`](https://github.com/codeops-studio/plugin-sdk) | The plugin SDK — the foundation to build plugins that run on Android |
-| [`plugin-runtime`](https://github.com/codeops-studio/plugin-runtime) | The plugin sandbox that enforces security |
-| [`ide`](https://github.com/euptron/CodeOps-Studio) | CodeOps Studio — the IDE itself |
+- Almost as capable as Microsoft VS Code, Zed and Android Studio.
 
-## Get started
+## Get it
 
-- **For users** – Download the IDE [here](https://codeopsstudio.pages.dev)
-- **For plugin developers** – Read the [documentation](.github/docs/root.md)
-- **For contributors** – Check our [contributing guide](.github/docs/CONTRIBUTING.md)
+- [Download the app](https://github.com/euptron/CodeOps-Studio/releases)
+- [View the source code](https://github.com/euptron/CodeOps-Studio)
+- [Visit the website](https://codeopsstudio.pages.dev)
