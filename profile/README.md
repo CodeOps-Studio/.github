@@ -2,7 +2,7 @@
 
 Motto: **Code anywhere, anytime.**
 
-aka `CodeOps` is a general-purpose IDE for Android. Edit, run and deploy code right from your Android phone or tablet.
+`CodeOps` is a general-purpose IDE for Android. Edit, run and deploy code right from your Android phone or tablet.
 
 ## Our aim
 
@@ -13,7 +13,7 @@ To develop a full-featured, native IDE for Android OS.
 
 ## Capability
 
-- Almost as capable as Microsoft VS Code, Zed and Android Studio.
+- Delivers desktop-class IDE workflows on Android.
 
 ## Get it
 
